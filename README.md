@@ -2,7 +2,7 @@
 
 <h2>Hi ! This is my profile</h2>
 
-<sub><code>◈ Skykiller099</code> &nbsp;·&nbsp; <code>fork · star · ship</code></sub>
+<sub><code>◈ Theo Amores</code> &nbsp;·&nbsp; <code>fork · star · ship</code></sub>
 
 </div>
 
@@ -26,11 +26,11 @@
 
 <br/>
 
-![](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fskykiller099&query=%24.public_repos&label=Public%20Repos&style=flat-square&color=4D9EFF&labelColor=060810&logo=github)
+![](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftheoamores&query=%24.public_repos&label=Public%20Repos&style=flat-square&color=4D9EFF&labelColor=060810&logo=github)
 &nbsp;
-![](https://img.shields.io/github/stars/skykiller099?style=flat-square&label=Stars&color=4D9EFF&labelColor=060810&logo=github)
+![](https://img.shields.io/github/stars/theoamores?style=flat-square&label=Stars&color=4D9EFF&labelColor=060810&logo=github)
 &nbsp;
-![](https://img.shields.io/github/followers/skykiller099?style=flat-square&label=Followers&color=4D9EFF&labelColor=060810&logo=github)
+![](https://img.shields.io/github/followers/theoamores?style=flat-square&label=Followers&color=4D9EFF&labelColor=060810&logo=github)
 
 </div>
 
@@ -85,9 +85,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/skykiller099/skykiller099/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skykiller099/skykiller099/output/github-contribution-grid-snake.svg"/>
-  <img alt="snake" src="https://raw.githubusercontent.com/skykiller099/skykiller099/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/theoamores/theoamores/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/theoamores/theoamores/output/github-contribution-grid-snake.svg"/>
+  <img alt="snake" src="https://raw.githubusercontent.com/theoamores/theoamores/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </picture>
 
 </div>
